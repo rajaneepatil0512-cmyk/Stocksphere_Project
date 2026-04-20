@@ -1,0 +1,646 @@
+{
+  "portfolio": [
+    {
+      "id": 1,
+      "stock": "Reliance",
+      "quantity": 10,
+      "buyPrice": 2500,
+      "currentPrice": 2700
+    },
+    {
+      "id": 2,
+      "stock": "TCS",
+      "quantity": 5,
+      "buyPrice": 3200,
+      "currentPrice": 3100
+    },
+    {
+      "id": 3,
+      "stock": "Infosys",
+      "quantity": 8,
+      "buyPrice": 1500,
+      "currentPrice": 1650
+    },
+    {
+      "id": 4,
+      "stock": "HDFC Bank",
+      "quantity": 6,
+      "buyPrice": 1600,
+      "currentPrice": 1700
+    }
+  ],
+  "subscriptions": [
+    {
+      "id": 1,
+      "productId": 2,
+      "productName": "Advanced Pack",
+      "price": "₹15,000",
+      "date": "2026-03-03T10:30:00.000Z"
+    },
+    {
+      "productId": 1,
+      "productName": "Beginner Pack",
+      "price": "₹5,000",
+      "date": "2026-04-11T05:56:20.937Z",
+      "id": 2
+    },
+    {
+      "productId": 4,
+      "productName": "Algo Trading Pack",
+      "price": "₹50,000",
+      "date": "2026-04-11T05:56:36.066Z",
+      "id": 3
+    },
+    {
+      "productId": 3,
+      "productName": "Pro Trader Pack",
+      "price": "₹25,000",
+      "date": "2026-04-15T04:11:06.885Z",
+      "id": 4
+    },
+    {
+      "productId": 4,
+      "productName": "Algo Trading Pack",
+      "price": "₹50,000",
+      "date": "2026-04-15T14:46:33.422Z",
+      "id": 5
+    },
+    {
+      "productId": 1,
+      "productName": "Beginner Pack",
+      "price": "₹5,000",
+      "date": "2026-04-15T14:46:59.104Z",
+      "id": 6
+    },
+    {
+      "productId": 1,
+      "productName": "Beginner Pack",
+      "price": "₹5,000",
+      "date": "2026-04-17T06:36:30.773Z",
+      "id": 7
+    },
+    {
+      "productId": 2,
+      "productName": "Advanced Pack",
+      "price": "₹15,000",
+      "date": "2026-04-17T06:36:44.630Z",
+      "id": 8
+    }
+  ],
+  "plans": [
+    {
+      "id": 1,
+      "name": "Starter",
+      "monthly": 499,
+      "yearly": 4999,
+      "features": [
+        "Live Market Data",
+        "Basic Charts",
+        "Portfolio Tracking"
+      ],
+      "highlight": false
+    },
+    {
+      "id": 2,
+      "name": "Pro",
+      "monthly": 999,
+      "yearly": 9999,
+      "features": [
+        "Advanced Charts",
+        "AI Predictions",
+        "Intraday Signals",
+        "Priority Support"
+      ],
+      "highlight": true
+    },
+    {
+      "id": 3,
+      "name": "Premium",
+      "monthly": 1999,
+      "yearly": 19999,
+      "features": [
+        "All Pro Features",
+        "Expert Recommendations",
+        "Personal Advisor",
+        "Exclusive Reports"
+      ],
+      "highlight": false
+    }
+  ],
+  "subscribe": [
+    {
+      "planId": 1,
+      "name": "Starter",
+      "price": 499,
+      "type": "monthly",
+      "date": "2026-04-15T04:14:12.160Z",
+      "id": 1
+    },
+    {
+      "planId": 3,
+      "name": "Premium",
+      "price": 1999,
+      "type": "monthly",
+      "date": "2026-04-15T04:14:37.198Z",
+      "id": 2
+    },
+    {
+      "planId": 2,
+      "name": "Pro",
+      "price": 9999,
+      "type": "yearly",
+      "date": "2026-04-15T04:14:51.067Z",
+      "id": 3
+    },
+    {
+      "planId": 3,
+      "name": "Premium",
+      "price": 1999,
+      "type": "monthly",
+      "date": "2026-04-15T14:53:36.354Z",
+      "id": 4
+    },
+    {
+      "planId": 2,
+      "name": "Pro",
+      "price": 9999,
+      "type": "yearly",
+      "date": "2026-04-17T06:37:26.457Z",
+      "id": 5
+    }
+  ],
+  "market": [
+    {
+      "id": 1,
+      "name": "NIFTY 50",
+      "price": 22648.55,
+      "change": 4.15,
+      "percent": 0.02
+    },
+    {
+      "id": 2,
+      "name": "SENSEX",
+      "price": 73814.89,
+      "change": 5.37,
+      "percent": 0.01
+    },
+    {
+      "id": 3,
+      "name": "BANK NIFTY",
+      "price": 48368.83,
+      "change": 8.56,
+      "percent": 0.02
+    }
+  ],
+  "signin": [
+    {
+      "id": 1,
+      "email": "user@gmail.com",
+      "password": "123456"
+    },
+    {
+      "email": "rajaneepatil0512@gmail.com",
+      "password": "12345",
+      "id": 2
+    },
+    {
+      "email": "Shourya@gmail.com",
+      "password": "12345",
+      "id": 3
+    },
+    {
+      "email": "rajaneepatil0512@gmail.com",
+      "password": "12345",
+      "id": 4
+    },
+    {
+      "email": "Shourya@gmail.com",
+      "password": "12345",
+      "id": 5
+    },
+    {
+      "email": "rajaneepatil0512@gmail.com",
+      "password": "12345",
+      "id": 6
+    },
+    {
+      "email": "rajaneepatil0512@gmail.com",
+      "password": "12345",
+      "id": 7
+    },
+    {
+      "email": "Kenil@gmail.com",
+      "password": "12345",
+      "id": 8
+    },
+    {
+      "email": "rajaneepatil0512@gmail.com",
+      "password": "12345",
+      "id": 9
+    },
+    {
+      "email": "bhumi@gmail.com",
+      "password": "12345",
+      "id": 10
+    },
+    {
+      "email": "bhumi@gmail.com",
+      "password": "12345",
+      "id": 11
+    },
+    {
+      "email": "om@gmail.com",
+      "password": "12345",
+      "id": 12
+    },
+    {
+      "email": "rajaneepatil0512@gmail.com",
+      "password": "12345",
+      "id": 13
+    },
+    {
+      "email": "rajaneepatil0512@gmail.com",
+      "password": "12345",
+      "id": 14
+    },
+    {
+      "email": "sharvil@gmail.com",
+      "password": "12345",
+      "id": 15
+    }
+  ],
+  "users": [
+    {
+      "name": "Rajanee Patil",
+      "email": "rajaneepatil0512@gmail.com",
+      "password": "12345",
+      "confirmPassword": "12345",
+      "id": 2
+    },
+    {
+      "name": "Shourya Mahajan",
+      "email": "shourya@gmail.com",
+      "password": "123",
+      "confirmPassword": "123",
+      "id": 3
+    },
+    {
+      "name": "Gaurik Mahajan",
+      "email": "gaurik@gmail.com",
+      "phone": "9344544343",
+      "accountType": "HNI",
+      "balance": 1000,
+      "id": 5
+    },
+    {
+      "name": "Rajanee Patil",
+      "email": "rajaneepatil0512@gmail.com",
+      "phone": "9344544343",
+      "accountType": "HNI",
+      "balance": 5000,
+      "id": 6
+    },
+    {
+      "name": "Kenil Mahajan",
+      "email": "kenil@gmail.com",
+      "password": "12345",
+      "confirmPassword": "12345",
+      "id": 7
+    },
+    {
+      "name": "Gaurik Mahajan",
+      "email": "gaurik@gmail.com",
+      "password": "12345",
+      "confirmPassword": "12345",
+      "id": 8
+    },
+    {
+      "name": "Bhumi Sharma",
+      "email": "bhumi@gmail.com",
+      "password": "12345",
+      "confirmPassword": "12345",
+      "id": 9
+    },
+    {
+      "name": "Om Mahajan",
+      "email": "om@gmail.com",
+      "password": "12345",
+      "confirmPassword": "12345",
+      "id": 10
+    },
+    {
+      "name": "Sharvil Mahajan",
+      "email": "sharvil@gmail.com",
+      "password": "12345",
+      "confirmPassword": "12345",
+      "id": 11
+    }
+  ],
+  "ipos": [
+    {
+      "id": "1001",
+      "IPOName": "Ace Alpha Tech Limited IPO",
+      "company": "AlphaTech Solutions",
+      "openDate": "2026-03-25",
+      "closeDate": "2026-03-30",
+      "price": "500",
+      "lot": "100",
+      "status": "Upcoming",
+      "sector": "",
+      "listingDate": "2026-03-15"
+    },
+    {
+      "id": "1002",
+      "IPOName": "Reliance Jio IPO ",
+      "company": "Reliance Industries Limited",
+      "openDate": "2026-03-05",
+      "closeDate": "2026-03-07",
+      "price": "500",
+      "lot": "1000",
+      "status": "Upcoming",
+      "listingDate": "2026-03-15"
+    },
+    {
+      "id": "1003",
+      "IPOName": "Infosys Limited",
+      "company": "Infosys",
+      "openDate": "2026-03-13",
+      "closeDate": "2026-03-07",
+      "price": 180,
+      "lot": "1000",
+      "status": "open",
+      "listingDate": "2026-03-15"
+    },
+    {
+      "id": "1004",
+      "IPOName": "Tata Consultancy Services Ltd IPO",
+      "company": "Tata Consultancy Services",
+      "openDate": "2026-03-05",
+      "closeDate": "2026-03-07",
+      "price": "300",
+      "listingDate": "2026-03-15",
+      "status": "Open"
+    },
+    {
+      "id": "1005",
+      "IPOName": " ICICI Prudential Asset Management Company (AMC) IPO",
+      "company": "ICICI Bank",
+      "openDate": "2026-03-05",
+      "closeDate": "2026-03-07",
+      "price": 300,
+      "listingDate": "2026-03-15",
+      "status": "open"
+    },
+    {
+      "id": "1006",
+      "IPOName": "SBI Mutual Fund IPO",
+      "company": "State Bank of India",
+      "openDate": "2026-03-05",
+      "closeDate": "2026-03-07",
+      "price": "400",
+      "lot": "500",
+      "status": "Upcoming",
+      "listingDate": "2026-03-15"
+    },
+    {
+      "id": "1007",
+      "IPOName": "Adani Enterprises Limited NCD",
+      "company": "Adani Enterprises",
+      "openDate": "2026-03-05",
+      "closeDate": "2026-03-07",
+      "price": "180",
+      "listingDate": "2026-03-15",
+      "status": "open"
+    }
+  ],
+  "ipoApplications": [
+    {
+      "id": 1,
+      "company": "Reliance Technologies",
+      "price": "500 - 550",
+      "lot": 20,
+      "status": "Applied",
+      "appliedAt": "2026-04-12T09:15:00.000Z"
+    },
+    {
+      "id": 2,
+      "company": "Alpha Finance",
+      "price": "300 - 350",
+      "lot": 15,
+      "status": "Applied",
+      "appliedAt": "2026-04-12T11:30:00.000Z"
+    },
+    {
+      "id": 3,
+      "company": "Beta Pharmaceuticals",
+      "price": "450 - 500",
+      "lot": 10,
+      "status": "Applied",
+      "appliedAt": "2026-04-11T10:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "company": "Gamma Energy",
+      "price": "250 - 280",
+      "lot": 25,
+      "status": "Applied",
+      "appliedAt": "2026-04-10T14:45:00.000Z"
+    },
+    {
+      "id": 5,
+      "company": "Delta Infra",
+      "price": "600 - 650",
+      "lot": 12,
+      "status": "Applied",
+      "appliedAt": "2026-04-12T13:20:00.000Z"
+    },
+    {
+      "id": 6,
+      "company": "Epsilon Tech",
+      "price": "700 - 750",
+      "lot": 8,
+      "status": "Applied",
+      "appliedAt": "2026-04-09T09:10:00.000Z"
+    },
+    {
+      "ipoId": 4,
+      "company": "Gamma Energy",
+      "sector": "Energy",
+      "price": "250 - 280",
+      "lot": 50,
+      "status": "Applied",
+      "appliedAt": "2026-04-17T06:39:12.459Z",
+      "id": 7
+    }
+  ],
+  "userdata": [
+    {
+      "id": 1,
+      "name": "Raj Patil",
+      "email": "raj@gmail.com",
+      "subject": "IPO Inquiry",
+      "message": "I want details about upcoming IPOs"
+    },
+    {
+      "id": 2,
+      "name": "Amit Sharma",
+      "email": "amit@gmail.com",
+      "subject": "Account Issue",
+      "message": "Unable to login into my account"
+    },
+    {
+      "id": 3,
+      "name": "Sneha Gupta",
+      "email": "sneha@gmail.com",
+      "subject": "Investment Help",
+      "message": "Need guidance for IPO investment"
+    },
+    {
+      "name": "Rajanee Patil",
+      "email": "rajaneepatil0512@gmail.com",
+      "subject": "For IPO Details",
+      "message": "Provide details of HDFC Ipo ",
+      "id": 4
+    },
+    {
+      "name": "Gaurik Mahajan",
+      "email": "gaurik@gmail.com",
+      "subject": "For IPO Details",
+      "message": "Provide details of Upcoming IPO",
+      "id": 5
+    },
+    {
+      "name": "Sharvil Mahajan",
+      "email": "sharvil@gmail.com",
+      "subject": "For IPO Details",
+      "message": "Provide IPO Design",
+      "id": 6
+    }
+  ],
+  "wallet": {
+    "balance": 85900
+  },
+  "transactions": [
+    {
+      "id": 1,
+      "type": "Credit",
+      "amount": 20000,
+      "date": "2026-04-10T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "type": "Debit",
+      "amount": 5000,
+      "date": "2026-04-11T12:30:00.000Z"
+    },
+    {
+      "type": "Credit",
+      "amount": 10000,
+      "date": "2026-04-13T13:47:01.140Z",
+      "id": 3
+    },
+    {
+      "type": "Debit",
+      "amount": 100,
+      "date": "2026-04-13T13:47:10.711Z",
+      "id": 4
+    },
+    {
+      "type": "Credit",
+      "amount": 30000,
+      "date": "2026-04-13T14:37:58.462Z",
+      "id": 5
+    },
+    {
+      "type": "Debit",
+      "amount": 6000,
+      "date": "2026-04-16T12:57:12.590Z",
+      "id": 6
+    },
+    {
+      "type": "Credit",
+      "amount": 3000,
+      "date": "2026-04-17T06:35:31.611Z",
+      "id": 7
+    },
+    {
+      "type": "Debit",
+      "amount": 1000,
+      "date": "2026-04-17T06:35:40.773Z",
+      "id": 8
+    }
+  ],
+  "investments": [
+    {
+      "fundName": "ICICI Technology Fund",
+      "category": "Sectoral",
+      "returns": "22.3%",
+      "risk": "High",
+      "date": "4/14/2026, 7:16:41 PM",
+      "id": 1
+    },
+    {
+      "fundName": "Axis Bluechip Fund",
+      "category": "Large Cap",
+      "returns": "12.5%",
+      "risk": "Moderate",
+      "date": "4/14/2026, 7:17:00 PM",
+      "id": 2
+    },
+    {
+      "fundName": "ICICI Technology Fund",
+      "category": "Sectoral",
+      "returns": "22.3%",
+      "risk": "High",
+      "date": "4/15/2026, 10:24:43 PM",
+      "id": 3
+    },
+    {
+      "fundName": "HDFC Balanced Advantage",
+      "category": "Hybrid",
+      "returns": "10.1%",
+      "risk": "Low",
+      "date": "4/15/2026, 10:51:05 PM",
+      "id": 4
+    },
+    {
+      "fundName": "SBI Small Cap Fund",
+      "category": "Small Cap",
+      "returns": "18.2%",
+      "risk": "High",
+      "date": "4/15/2026, 10:51:31 PM",
+      "id": 5
+    },
+    {
+      "fundName": "ICICI Technology Fund",
+      "category": "Sectoral",
+      "returns": "22.3%",
+      "risk": "High",
+      "date": "4/17/2026, 12:11:19 PM",
+      "id": 6
+    }
+  ],
+  "contacts": [
+    {
+      "name": "Rajanee Patil",
+      "email": "rajaneepatil0512@gmail.com",
+      "message": "Hi",
+      "date": "4/14/2026, 8:41:18 PM",
+      "id": 1
+    },
+    {
+      "name": "Rajanee Patil",
+      "email": "rajaneepatil0512@gmail.com",
+      "message": "hi",
+      "date": "4/14/2026, 10:21:24 PM",
+      "id": 2
+    },
+    {
+      "name": "Gaurik Mahajan",
+      "email": "gaurik@gmail.com",
+      "message": "Alpha Finance",
+      "date": "4/15/2026, 10:26:56 PM",
+      "id": 3
+    }
+  ]
+}
